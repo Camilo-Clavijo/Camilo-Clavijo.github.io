@@ -33,11 +33,11 @@ export const skills = [
   },
   {
     category: "Backend",
-    items: ["Node.js", "Express", "REST APIs", "PostgreSQL"],
+    items: ["Node.js", "PostgreSQL"],
   },
   {
     category: "Herramientas",
-    items: ["Git & GitHub", "Figma", "Docker"],
+    items: ["Git & GitHub", "Visual Studio Code", "Docker"],
   },
 ];
 
